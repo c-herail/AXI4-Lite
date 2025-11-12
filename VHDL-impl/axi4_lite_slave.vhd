@@ -1,6 +1,17 @@
+-- ================================================================================ --
+-- module name : axi4_lite_slave                                                    --
+-- version     : 1.0                                                                --
+--                                                                                  --
+-- description : implementation of a AXI4-Lite slave with configurable data width   --
+--    and address width. Other configurations depend of the internal architecture.  --
+--                                                                                  --
+-- reference   : ARM IHI 0022E (ID033013) "AMBA AXI and ACE Protocol Specification" --
+-- ================================================================================ --
+
 library ieee;
     use ieee.std_logic_1164.all;
     use ieee.numeric_std.all;
+    use ieee.math_real.all;
 
 entity axi4_lite_slave is
   generic (

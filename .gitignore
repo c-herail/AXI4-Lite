@@ -1,0 +1,13 @@
+# ignore vscode files
+*.vscode
+
+# ignore modelsim files
+transcript
+*.wlf
+*.ini
+
+# ignore compiled libraries
+rtl_lib/
+tb_lib/
+
+Vivado/
