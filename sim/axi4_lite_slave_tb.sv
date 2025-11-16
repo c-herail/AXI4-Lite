@@ -1,6 +1,6 @@
 `timescale 1ns/1ps
 
-// comment to disable debug logs
+// uncomment to enable debug logs
 //`define VERBOSE
 
 `ifdef VERBOSE

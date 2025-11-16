@@ -18,7 +18,7 @@ function compile_src_vhdl {
 }
 
 function compile_src_sv {
-    vlog -sv +acc -svinputport=net -work LIB_RTL ../sv-impl/axi4_lite_slave.sv
+    vlog -sv +acc -svinputport=net -work rtl_lib ../sv-impl/axi4_lite_slave.sv
 }
 
 function compile_tb {
